@@ -69,6 +69,9 @@ WEGO_SHA := 14b1e3643badf55963df2889aacd31094a13ac99
 # renovate: datasource=crate depName=mcat
 MCAT_VERSION := 0.6.9
 
+# renovate: datasource=crate depName=xremap
+XREMAP_VERSION := 0.15.19
+
 # SHA256 of https://claude.ai/install.sh. Anthropic updates the installer in-place;
 # on mismatch, review the new script and bump this SHA.
 CLAUDE_INSTALL_SCRIPT_SHA256 := b315b46925a9bfb9422f2503dd5aa649f680832f4c076b22d87c39d578c3d830
@@ -270,6 +273,7 @@ go_tool_install:
 
 cargo_tool_install:
 	cargo install mcat --version $(MCAT_VERSION) --locked
+	cargo install xremap --version $(XREMAP_VERSION) --locked --features wlroots
 
 lsp_update:
 	pipx install pyright==$(PYRIGHT_VERSION) --force

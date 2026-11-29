@@ -1,11 +1,12 @@
 keymap:
   - name: Ctrl-H -> Backspace
     application:
-      only: [Chromium]
+      # Wayland (labwc) reports the snap Chromium app_id as "chromium"; "Chromium" is the X11 WM_CLASS.
+      only: [chromium, Chromium]
     remap:
       C-h: backspace
   - name: Ctrl-N -> Down
     application:
-      only: [Chromium, firefox]
+      only: [chromium, Chromium, firefox]
     remap:
       C-n: down
