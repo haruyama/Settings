@@ -1,4 +1,6 @@
 # Example autostart file
+#
+~/.cargo/bin/xremap --watch=device ~/.config/xremap/config.yml >/dev/null 2>&1 &
 
 # Set background color.
 swaybg -c '#113344' >/dev/null 2>&1 &
