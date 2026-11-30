@@ -68,7 +68,7 @@ commit = '65846025c15494983dafe5e3b46c8f88ab2e9635'
 # renovate: datasource=git-refs depName=https://codeberg.org/andyg/leap.nvim branch=main
 [[plugins]]
 repo = 'https://codeberg.org/andyg/leap.nvim'
-commit = '277e04fad21e3af05a55cc414757b09a704f2a92'
+commit = '2f71549c519d8c047b3e3fd3c42261a6981998bc'
 hook_source = '''
 source ~/.vim/my/plugins/leap.nvim.lua
 '''
