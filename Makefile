@@ -11,7 +11,7 @@ ASDF_SHA256 := 6d45e6fab12f50a259b5643adf06a2e77af30a87300b4402440eda09af467a6d
 UV_VERSION := 0.13.11
 # SHA256 of uv-x86_64-unknown-linux-gnu.tar.gz from GitHub release assets.
 # Must be updated together with UV_VERSION.
-UV_SHA256 := bf65ac1a0af10f92c522d91ac096c7c0a39657647b155577e7836c2cbbb4526c
+UV_SHA256 := 302504ac093f11a479d0618c2ebacd08ebeae16eb396b95a306a303a1a5ae6e3
 
 # renovate: datasource=github-releases depName=rust-lang/rustup
 RUSTUP_VERSION := 1.29.0
