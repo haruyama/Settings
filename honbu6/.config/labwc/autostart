@@ -1,5 +1,14 @@
 # Example autostart file
 #
+# A previous session's xremap can survive a labwc crash and keep the keyboard
+# grabbed, leaving the new session without keyboard input. Stop it first and
+# wait until it is gone (grab released) before starting a new one.
+pkill -u "$(id -u)" -x xremap
+for _ in 1 2 3 4 5 6 7 8 9 10; do
+	pgrep -u "$(id -u)" -x xremap >/dev/null || break
+	sleep 0.2
+done
+pkill -KILL -u "$(id -u)" -x xremap
 ~/.cargo/bin/xremap --watch=device ~/.config/xremap/config.yml >/dev/null 2>&1 &
 
 # Set background color.

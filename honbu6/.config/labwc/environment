@@ -53,6 +53,15 @@
 # WLR_NO_HARDWARE_CURSORS=1
 
 ##
+## Use the software (pixman) renderer instead of GLES2.
+## On this machine (GTX 1060 / nouveau, Mesa 26.2.x) the GL path hits
+## "fifo: fault ... REGION_VIOLATION ... channel killed" and labwc segfaults
+## inside libgallium. nouveau cannot reclock Pascal anyway, so GL gains little.
+##
+
+WLR_RENDERER=pixman
+
+##
 ## In order for labwc to work out of the box, the environment variable below
 ## is set to "1" by default to avoid menus with incorrect offset and blank
 ## windows with Java applications such as JetBrains and Intellij Idea.
