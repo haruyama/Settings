@@ -8,10 +8,10 @@ ASDF_VERSION := v0.20.2
 ASDF_SHA256 := 6d45e6fab12f50a259b5643adf06a2e77af30a87300b4402440eda09af467a6d
 
 # renovate: datasource=github-releases depName=astral-sh/uv
-UV_VERSION := 0.13.11
+UV_VERSION := 0.13.12
 # SHA256 of uv-x86_64-unknown-linux-gnu.tar.gz from GitHub release assets.
 # Must be updated together with UV_VERSION.
-UV_SHA256 := 302504ac093f11a479d0618c2ebacd08ebeae16eb396b95a306a303a1a5ae6e3
+UV_SHA256 := 0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee
 
 # renovate: datasource=github-releases depName=rust-lang/rustup
 RUSTUP_VERSION := 1.29.0
