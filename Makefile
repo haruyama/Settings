@@ -58,7 +58,7 @@ GORE_VERSION := v0.7.0
 # renovate: datasource=go depName=github.com/evilmartians/lefthook/v2
 LEFTHOOK_VERSION := v2.2.4
 # renovate: datasource=go depName=github.com/Shougo/ng
-NG_VERSION := v0.12.0
+NG_VERSION := v0.14.0
 # renovate: datasource=go depName=github.com/k1LoW/tbls
 TBLS_VERSION := v1.97.0
 
