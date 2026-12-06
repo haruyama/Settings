@@ -206,7 +206,7 @@ depends = 'nvim-treesitter'
 # renovate: datasource=git-refs depName=https://github.com/kevinhwang91/nvim-bqf branch=main
 [[plugins]]
 repo = 'kevinhwang91/nvim-bqf'
-commit = 'c282a62bec6c0621a1ef5132aa3f4c9fc4dcc2c7'
+commit = '7e04e5abf4312b767afb876522ab85622beaa0f8'
 
 # renovate: datasource=git-refs depName=https://github.com/Wansmer/treesj branch=main
 [[plugins]]
