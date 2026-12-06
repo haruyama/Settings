@@ -15,7 +15,7 @@ source ~/.vim/my/plugins/lualine.nvim.lua
 # renovate: datasource=git-refs depName=https://github.com/folke/tokyonight.nvim branch=main
 [[plugins]]
 repo = 'folke/tokyonight.nvim'
-commit = 'cdc07ac78467a233fd62c493de29a17e0cf2b2b6'
+commit = 'd8e9ca64c0b8e574051f14bf1486ecd12b81de89'
 hook_source = '''
 set termguicolors
 colorscheme tokyonight-night
