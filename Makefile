@@ -39,7 +39,7 @@ TASK_VERSION := v3.55.0
 # renovate: datasource=go depName=github.com/suzuki-shunsuke/pinact/v3
 PINACT_VERSION := v3.10.1
 # renovate: datasource=go depName=github.com/derailed/k9s
-K9S_VERSION := v0.51.0
+K9S_VERSION := v0.60.0
 # renovate: datasource=go depName=github.com/hashicorp/terraform-ls
 TERRAFORM_LS_VERSION := v0.39.1
 
