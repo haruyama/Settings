@@ -30,7 +30,7 @@ UHK_AGENT_APPIMAGE := $(HOME)/bin/UHK.Agent.AppImage
 # renovate: datasource=go depName=golang.org/x/tools
 GOIMPORTS_VERSION := v0.53.0
 # renovate: datasource=go depName=golang.org/x/tools/gopls
-GOPLS_VERSION := v0.24.0
+GOPLS_VERSION := v0.25.0
 # renovate: datasource=go depName=github.com/rhysd/actionlint
 ACTIONLINT_VERSION := v1.7.12
 # renovate: datasource=go depName=github.com/go-task/task/v3
