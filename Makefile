@@ -45,7 +45,7 @@ TERRAFORM_LS_VERSION := v0.39.1
 
 # NOTE: on a major-version bump, also update the /v2 segment in go_tool_install below.
 # renovate: datasource=go depName=github.com/golangci/golangci-lint/v2
-GOLANGCI_LINT_VERSION := v2.15.0
+GOLANGCI_LINT_VERSION := v2.16.0
 
 # renovate: datasource=go depName=github.com/klauspost/asmfmt
 ASMFMT_VERSION := v1.3.2
