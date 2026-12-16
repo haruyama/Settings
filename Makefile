@@ -67,7 +67,7 @@ TBLS_VERSION := v1.97.0
 WEGO_SHA := 14b1e3643badf55963df2889aacd31094a13ac99
 
 # renovate: datasource=crate depName=mcat
-MCAT_VERSION := 0.6.9
+MCAT_VERSION := 0.7.0
 
 # renovate: datasource=crate depName=xremap
 XREMAP_VERSION := 0.15.20
