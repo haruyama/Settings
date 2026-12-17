@@ -70,7 +70,7 @@ WEGO_SHA := 14b1e3643badf55963df2889aacd31094a13ac99
 MCAT_VERSION := 0.7.0
 
 # renovate: datasource=crate depName=xremap
-XREMAP_VERSION := 0.15.20
+XREMAP_VERSION := 0.15.21
 
 # SHA256 of https://claude.ai/install.sh. Anthropic updates the installer in-place;
 # on mismatch, review the new script and bump this SHA.
