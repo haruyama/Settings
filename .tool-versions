@@ -1,6 +1,6 @@
 nodejs 26.13.0
 # renovate: datasource=github-releases depName=junegunn/fzf extractVersion=^v(?<version>.+)$
-fzf 0.75.0
+fzf 0.76.0
 golang 1.27.5
 hugo 0.172.3
 hadolint 2.16.1
