@@ -1,6 +1,6 @@
 @biomejs/biome@2.6.11
 @google/gemini-cli@0.73.0
-@openai/codex@0.177.4
+@openai/codex@0.178.0
 @stoplight/spectral-cli@6.17.1
 @textlint-ja/textlint-rule-preset-ai-writing@1.7.2
 cspell@10.7.0
