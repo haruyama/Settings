@@ -97,7 +97,7 @@ TS_LANGSERVER_VERSION := 6.1.0
 # renovate: datasource=pypi depName=flake8
 FLAKE8_VERSION := 7.5.0
 # renovate: datasource=pypi depName=mysql-mcp-server
-MYSQL_MCP_SERVER_VERSION := 0.4.5
+MYSQL_MCP_SERVER_VERSION := 0.5.0
 # renovate: datasource=pypi depName=pyaigis
 PYAIGIS_VERSION := 2.0.1
 # renovate: datasource=pypi depName=pyright
