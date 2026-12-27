@@ -89,11 +89,6 @@ FUGU_SHA := 981a4dec601a2be7d4a925a6bba435543a3066a8
 FUGU_HOME := $(HOME)/.fugu
 FUGU_REPO_URL := https://github.com/SakanaAI/fugu.git
 
-# renovate: datasource=npm depName=intelephense
-INTELEPHENSE_VERSION := 1.18.5
-# renovate: datasource=npm depName=typescript-language-server
-TS_LANGSERVER_VERSION := 6.1.0
-
 # renovate: datasource=pypi depName=flake8
 FLAKE8_VERSION := 7.5.0
 # renovate: datasource=pypi depName=mysql-mcp-server
@@ -103,7 +98,7 @@ PYAIGIS_VERSION := 2.0.1
 # renovate: datasource=pypi depName=pyright
 PYRIGHT_VERSION := 1.1.414
 
-.PHONY: update init git neovim gtk3 tmux tool_update tool_instal go_tool_install cargo_tool_install lsp_update lsp_install asdf asdf_plugin asdf_install asdf_update skkdic jetpack test clean all ssh_init ssh_agent bin_init neovim_init claude_install uv_install rustup_install fugu_fetch fugu_diff claude_fugu_install codex_fugu_install codex_fugu_dry_run deb_check uhk_agent_install
+.PHONY: update init git neovim gtk3 tmux tool_update tool_install go_tool_install cargo_tool_install npm_tool_install lsp_update lsp_install asdf asdf_plugin asdf_install asdf_update skkdic jetpack test clean all ssh_init ssh_agent bin_init neovim_init claude_install uv_install rustup_install fugu_fetch fugu_diff claude_fugu_install codex_fugu_install codex_fugu_dry_run deb_check uhk_agent_install
 
 update: asdf_update asdf_install tool_update deb_check
 #	vim -N -u ~/.vimrc -c "try | call dein#update() | finally | qall! | endtry" -U NONE -i NONE -V1 -e -s || echo ''
@@ -163,7 +158,7 @@ tool_update: tool_install
 deb_check:
 	$(CURDIR)/bin/check-deb-updates
 
-tool_install: lsp_update go_tool_install cargo_tool_install
+tool_install: lsp_update go_tool_install cargo_tool_install npm_tool_install
 	pipx install flake8==$(FLAKE8_VERSION) --force
 	pipx install mysql-mcp-server==$(MYSQL_MCP_SERVER_VERSION) --force
 	uv tool install --force pyaigis@$(PYAIGIS_VERSION)
@@ -275,9 +270,17 @@ cargo_tool_install:
 	cargo install mcat --version $(MCAT_VERSION) --locked
 	cargo install xremap --version $(XREMAP_VERSION) --locked --features wlroots
 
+# Sync global npm packages to the versions pinned in .default-npm-packages.
+# asdf-nodejs only installs that list when a new Node.js version is installed.
+# Not `npm update -g`: it ignores these pins. -r: a bare `npm install -g` would
+# install the current directory.
+npm_tool_install:
+	grep -vE '^[[:space:]]*(#|$$)' $(CURDIR)/.default-npm-packages | xargs -r npm install -g
+	asdf reshim nodejs
+
+# npm-based language servers are pinned in .default-npm-packages (npm_tool_install).
 lsp_update:
 	pipx install pyright==$(PYRIGHT_VERSION) --force
-	npm install -g intelephense@$(INTELEPHENSE_VERSION) typescript-language-server@$(TS_LANGSERVER_VERSION)
 
 lsp_install:
 	pipx install pyright==$(PYRIGHT_VERSION)
