@@ -2,10 +2,10 @@ ASDF_VIM_CONFIG="--with-tlib=ncurses --with-compiledby=asdf --enable-multibyte -
 
 # --- Pinned versions (managed by Renovate in Phase C) ---
 # renovate: datasource=github-releases depName=asdf-vm/asdf
-ASDF_VERSION := v0.20.2
+ASDF_VERSION := v0.20.3
 # SHA256 of asdf-$(ASDF_VERSION)-linux-amd64.tar.gz from GitHub release assets.
 # Must be updated together with ASDF_VERSION.
-ASDF_SHA256 := 6d45e6fab12f50a259b5643adf06a2e77af30a87300b4402440eda09af467a6d
+ASDF_SHA256 := 25b1521a800d1f6b4428666e17bea39e6f6775823b0713695a884b0589ccab13
 
 # renovate: datasource=github-releases depName=astral-sh/uv
 UV_VERSION := 0.14.0
