@@ -12,6 +12,8 @@
   // and yanked before we pull them.
   minimumReleaseAge: '3 days',
   internalChecksFilter: 'strict',
+  // goda.vim runs `go mod tidy` when it builds; keep go.mod/go.sum tidy in the PR too.
+  postUpdateOptions: ['gomodTidy'],
   packageRules: [
     {
       // The asdf manager tracks nodejs with `versioning: node`, whose default
@@ -43,6 +45,16 @@
       matchFileNames: ['**/jetpack.toml'],
       matchDatasources: ['git-refs'],
       minimumReleaseAgeBehaviour: 'timestamp-optional',
+      schedule: ['before 5am on monday'],
+    },
+    {
+      // goda.vim plugins are pinned twice: the Vim script in jetpack.toml and the
+      // Go modules in _config/nvim/goda-{cmp,fi}/go.mod. Both are built into one
+      // binary, so updating only one side can break the build. Must come after
+      // the jetpack rule; the same schedule keeps both sides in the same PR.
+      description: 'One PR for goda.vim and its plugins/extensions (jetpack.toml + go.mod)',
+      matchPackageNames: ['/^(https:\\/\\/)?github\\.com\\/[^\\/]+\\/goda[.-]/'],
+      groupName: 'goda.vim',
       schedule: ['before 5am on monday'],
     },
   ],

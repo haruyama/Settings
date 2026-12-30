@@ -128,6 +128,8 @@ neovim_init:
 	ln -fs ~/lib/Settings/_config/nvim/after ~/.config/nvim/after
 	ln -fs ~/lib/Settings/_config/vsnip ~/.config/vsnip
 	ln -fs ~/lib/Settings/_config/nvim/jetpack.toml ~/.config/nvim/jetpack.toml
+	ln -fns ~/lib/Settings/_config/nvim/goda-cmp ~/.config/nvim/goda-cmp
+	ln -fns ~/lib/Settings/_config/nvim/goda-fi ~/.config/nvim/goda-fi
 
 uv_init:
 	mkdir -p ~/.config/uv
