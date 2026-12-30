@@ -14,24 +14,6 @@ lspconfig('*', {
     root_markers = { "package.json"},
 })
 
--- https://zenn.dev/mochi/articles/e6b2735108157c
-lspconfig('denols',{
-    init_options = {
-        lint = true,
-        unstable = true,
-        suggest = {
-            imports = {
-                hosts = {
-                    ["https://deno.land"] = true,
-                    ["https://cdn.nest.land"] = true,
-                    ["https://crux.land"] = true,
-                },
-            },
-        },
-    },
-    root_markers = { "deno.json" },
-})
-vim.lsp.enable('denols')
 lspconfig('ts_ls', {
     root_markers = { "package.json" },
 })

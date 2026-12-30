@@ -47,7 +47,6 @@ vim.wo.signcolumn = "yes"
 -- vim.lsp.set_log_level("debug")
 
 -- local lspconfig = require'lspconfig'
--- lspconfig.denols.setup{capabilities = capabilities}
 -- lspconfig.pyright.setup{capabilities = capabilities}
 -- lspconfig.rls.setup{capabilities = capabilities}
 -- lspconfig.solargraph.setup{capabilities = capabilities}

@@ -300,7 +300,6 @@ asdf_plugin:
 	asdf plugin add terraform
 	asdf plugin add zig
 	asdf plugin add neovim
-	asdf plugin add deno https://github.com/asdf-community/asdf-deno.git
 	asdf plugin add nim https://github.com/asdf-community/asdf-nim
 	asdf plugin add hadolint https://github.com/looztra/asdf-hadolint
 	asdf plugin add golang https://github.com/kennyp/asdf-golang.git
