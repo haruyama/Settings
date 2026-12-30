@@ -1,3 +1,12 @@
+-- yanky は起動時にクリップボードを読むため、空だと
+-- "clipboard: error: Nothing is copied" が表示される。その読み込み中のメッセージを抑制する。
+local yanky = require("yanky")
+-- 再度 source しても、置き換え後の関数を保存して無限再帰しないようにする。
+yanky._init_history = yanky._init_history or yanky.init_history
+yanky.init_history = function()
+  vim.cmd([[silent lua require("yanky")._init_history()]])
+end
+
 require("yanky").setup({
   ring = {
     history_length = 100,

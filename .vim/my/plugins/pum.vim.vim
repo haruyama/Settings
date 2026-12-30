@@ -29,5 +29,5 @@ inoremap <C-t>   <C-v><Tab>
 "inoremap <C-y>   <Cmd>call pum#map#scroll_preview(+1)<CR>
 "inoremap <C-e>   <Cmd>call pum#map#scroll_preview(-1)<CR>
 
-inoremap <expr> <C-g>   ddc#map#insert_item(0)
-cnoremap <expr> <C-g>   ddc#map#insert_item(0)
+inoremap <expr> <C-g>   goda_cmp#map#insert_item(0)
+cnoremap <expr> <C-g>   goda_cmp#map#insert_item(0)
