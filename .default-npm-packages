@@ -2,7 +2,7 @@
 @google/gemini-cli@0.74.1
 @openai/codex@0.180.0
 @stoplight/spectral-cli@6.17.1
-@textlint-ja/textlint-rule-preset-ai-writing@1.7.3
+@textlint-ja/textlint-rule-preset-ai-writing@1.7.4
 cspell@10.7.0
 fixpack@4.0.0
 fx@40.0.2
